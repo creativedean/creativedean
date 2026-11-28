@@ -3,8 +3,6 @@
 Design graduate, Electronics Technician and Software Development student.
 I work across interface design, frontend development and hardware prototyping.
 
-## Chat
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/rover-dark.gif">
   <img src="assets/rover-light.gif" width="720" alt="Rover, the Windows XP search assistant, introducing Jean: design graduate, electronics technician and software development student. Stack: React, TypeScript, Go, PHP, Docker, WordPress, Webflow and Figma. Open to freelance projects and junior developer roles.">
