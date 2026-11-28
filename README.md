@@ -1,11 +1,21 @@
-### Hi there 👋
-Graduated in Design and a Technician in Electronics, I have a unique blend of creative and technical skills. I am proficient in software such as Photoshop, Illustrator, and Figma, along with solid programming knowledge in C and Front-end development using JavaScript, HTML, CSS, WordPress, and Webflow.
+# Jean Oliveira
 
-![blonde kid thumbs up gif](https://i.imgur.com/Y7Ugnee.gif)
+Design graduate, Electronics Technician and Software Development student.
+I work across interface design, frontend development and hardware prototyping.
+
+## Chat
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/rover-dark.gif">
+  <img src="assets/rover-light.gif" width="720" alt="Rover, the Windows XP search assistant, introducing Jean: design graduate, electronics technician and software development student. Stack: React, TypeScript, Go, PHP, Docker, WordPress, Webflow and Figma. Open to freelance projects and junior developer roles.">
+</picture>
 
 ## Contacts
-[![portfolio](https://img.shields.io/badge/portfolio-000?style=for-the-badge&logo=ko-fi&logoColor=white)](https://www.behance.net/creativedean)[![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jeancarmelo/)
-[![behance](https://img.shields.io/badge/behance-1769FF?style=for-the-badge&logo=behance&logoColor=white)](https://www.behance.net/creativedean)[![behance](https://img.shields.io/badge/freecodecamp-0A0A23?style=for-the-badge&logo=freecodecamp&logoColor=white)](https://www.freecodecamp.org/creativedean)
+
+[![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jeancarmelo/)
+[![behance](https://img.shields.io/badge/behance-1769FF?style=for-the-badge&logo=behance&logoColor=white)](https://www.behance.net/creativedean)
+[![freecodecamp](https://img.shields.io/badge/freecodecamp-0A0A23?style=for-the-badge&logo=freecodecamp&logoColor=white)](https://www.freecodecamp.org/creativedean)
 
 ## My utility belt
-[![My toolbox](https://skillicons.dev/icons?i=js,html,css,c,arduino,git,vscode,wordpress,figma,ps,ai,md,bash,autocad&perline=7)](https://github.com/creativedean)
+
+[![My toolbox](https://skillicons.dev/icons?i=js,ts,react,html,css,go,php,docker,wordpress,webflow,c,arduino,git,vscode,figma,ps,ai,md,bash,autocad&perline=10&theme=dark)](https://github.com/creativedean)

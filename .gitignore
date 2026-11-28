@@ -1,0 +1,11 @@
+# generator sources + frames (local only)
+_build/
+
+# impeccable working state
+.impeccable/
+
+# mac
+.DS_Store
+
+node_modules/
+PRODUCT.md
